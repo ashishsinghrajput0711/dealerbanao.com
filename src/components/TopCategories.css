@@ -1,0 +1,123 @@
+.top-category-container {
+  width: 90%;
+  margin: 50px auto;
+  font-family: Arial, sans-serif;
+}
+
+.top-category-container h2 {
+  color: #003366;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.slider-wrapper {
+  display: flex;
+  gap: 20px;
+  overflow: hidden;  
+}
+
+.cards-inner {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.card {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  flex: 1 1 calc(25% - 20px); /* 4 cards per row */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 200px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image size fixed */
+.category-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* Optional: avatar fallback (if image missing) */
+.avatar {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  background-color: #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  color: #003366;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 5px;
+  color: #003366;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card p {
+  font-size: 0.85rem;
+  color: #555;
+  height: 2.5em;
+  overflow: hidden;
+}
+
+/* Navigation buttons */
+.prev-btn,
+.next-btn {
+  background-color: #003366;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  transition: background 0.3s;
+  margin-top: 50px; /* perfectly centered with smaller image */
+}
+
+.prev-btn:hover,
+.next-btn:hover {
+  background-color: #0055a5;
+}
+
+/* Responsive */
+@media screen and (max-width: 1024px) {
+  .card {
+    flex: 1 1 calc(33.33% - 20px); /* 3 cards per row */
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .card {
+    flex: 1 1 calc(50% - 20px); /* 2 cards per row */
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .card {
+    flex: 1 1 100%; /* 1 card per row */
+  }
+}

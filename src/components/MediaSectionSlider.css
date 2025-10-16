@@ -1,0 +1,59 @@
+.media-slider-wrapper {
+  width: 90%;
+  margin: 50px auto;
+  overflow: hidden;
+}
+
+.media-slider-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Sliding cards wrapper */
+.sliding-cards {
+  display: flex;
+  gap: 20px;
+  width: 66.66%; /* 2 cards out of 3 columns */
+  overflow: hidden;
+  position: relative;
+}
+
+.sliding-cards .media-card {
+  flex: 0 0 50%;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.5s ease-in-out;
+}
+
+.media-card img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Static card */
+.static-card {
+  flex: 0 0 33.33%;
+}
+
+/* Animate sliding */
+.sliding-cards {
+  transform: translateX(0);
+}
+
+@keyframes slide {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .media-slider-container {
+    flex-direction: column;
+  }
+  .sliding-cards, .media-card, .static-card {
+    flex: 0 0 100%;
+  }
+}

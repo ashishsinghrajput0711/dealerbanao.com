@@ -1,0 +1,73 @@
+/* Section background and text */
+.ayurvedic-section {
+  background: linear-gradient(135deg, #4caf50, #81c784); /* green gradient */
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Heading animation */
+.animate-fade {
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: fadeInUp 1s forwards;
+  animation-delay: 0.3s;
+}
+
+/* Paragraph animation with delay */
+.animate-fade-delay {
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: fadeInUp 1s forwards;
+  animation-delay: 0.6s;
+}
+
+/* Button animation */
+.animate-button {
+  opacity: 0;
+  transform: scale(0.8);
+  animation: fadeInScale 0.8s forwards;
+  animation-delay: 1s;
+  transition: all 0.3s ease-in-out;
+}
+
+.animate-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Fade in from bottom animation */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Fade in with scale */
+@keyframes fadeInScale {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .ayurvedic-section {
+    padding: 60px 20px;
+  }
+
+  .ayurvedic-section h2 {
+    font-size: 2rem;
+  }
+
+  .ayurvedic-section p.lead {
+    font-size: 1rem;
+  }
+
+  .ayurvedic-section .btn {
+    font-size: 0.95rem;
+    padding: 0.6rem 1.5rem;
+  }
+}

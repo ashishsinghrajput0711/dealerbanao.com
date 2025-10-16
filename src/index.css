@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.media-section-wrapper {
+  overflow-x: hidden; /* hide horizontal scrollbar */
+}
+
+/* OR globally */
+body {
+  overflow-x: hidden;
+}
