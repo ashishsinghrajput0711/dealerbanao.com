@@ -1,8 +1,8 @@
 import "./App.css";
+import Header from "../src/components/Header"
 import CustomerReview from "./components/CustomerReview";
 import FAQ from "./components/FAQ";
 import Footer from "./components/Footer";
-import Header from "./components/header";
 import MediaSection from "./components/MediaSection";
 import MediaSection2 from "./components/MediaSection2";
 
@@ -21,7 +21,7 @@ import DiscoverDistributorsInquiries from "./components/DiscoverDistributorsInqu
 function App() {
   return (
     <>
-      <Header />
+      <Header/>
       <MediaSection />
       {/* <TwoCardsSlider/> */}
       <BootstrapTwoCardsCarousel/>
